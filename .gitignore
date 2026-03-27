@@ -1,0 +1,31 @@
+# Virtual Environments
+venv/
+ENV/
+.venv/
+
+# Local Databases
+instance/*.db
+*.sqlite3
+instance/
+
+# Secret Keys / Environment
+.env
+.flaskenv
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE Settings
+.idea/
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
